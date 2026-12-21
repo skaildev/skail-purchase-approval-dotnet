@@ -73,5 +73,5 @@ function start(cwd: string, dll: string, ready: RegExp): Promise<Managed> {
   });
 }
 
-export const startWeb = () => start(WEB_DIR, resolve(WEB_DIR, "bin/Debug/net8.0/SkailPurchaseApproval.Web.dll"), /Now listening on/);
-export const startWorker = () => start(WORKER_DIR, resolve(WORKER_DIR, "bin/Debug/net8.0/SkailPurchaseApproval.Worker.dll"), /Application started/);
+export const startWeb = () => start(WEB_DIR, resolve(WEB_DIR, "bin/Debug/net10.0/SkailPurchaseApproval.Web.dll"), /Now listening on/);
+export const startWorker = () => start(WORKER_DIR, resolve(WORKER_DIR, "bin/Debug/net10.0/SkailPurchaseApproval.Worker.dll"), /Application started/);
